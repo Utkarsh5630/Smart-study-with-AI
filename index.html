@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartStudy AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">SmartStudy.</div>
+
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#download">Download</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Master Your Studies with <span style="color: var(--primary);">AI Precision.</span></h1>
+        <p>
+          Elevate your learning experience with SmartStudy. Our AI assistant helps you organize notes, track progress, and stay focused so you can achieve your academic goals faster.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#" class="btn primary-btn" id="openChat">
+            Launch Assistant
+          </a>
+          <a href="#features" class="btn secondary-btn">
+            Explore Features
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg" alt="SmartStudy in action">
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <h2 class="section-title">Why SmartStudy?</h2>
+      <div class="feature-list">
+        <div class="feature-card">
+          <h3>Progress Tracking</h3>
+          <p>Visualize your learning curve with detailed analytics and personalized study insights.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>AI Smart Notes</h3>
+          <p>Transform messy lectures into structured, searchable notes using our advanced AI algorithms.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Dynamic Reminders</h3>
+          <p>Never miss a deadline. Our system adapts to your schedule and keeps you on track.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <h2 class="section-title">Trusted by Students</h2>
+      <div class="testimonial-container">
+        <div class="testimonial">
+          <p>"The AI notes feature is a literal lifesaver. It captures things I completely missed during lectures."</p>
+          <h4>Rahul Sharma</h4>
+        </div>
+
+        <div class="testimonial">
+          <p>"Finally, a productivity app that actually feels intuitive. The progress tracking keeps me motivated."</p>
+          <h4>Priya Verma</h4>
+        </div>
+
+        <div class="testimonial">
+          <p>"SmartStudy is my secret weapon for exam season. I can't imagine studying without it anymore."</p>
+          <h4>Aman Gupta</h4>
+        </div>
+      </div>
+    </section>
+
+    <section class="download" id="download">
+      <h2>Ready to excel?</h2>
+      <p>Join thousands of students who are already using SmartStudy to unlock their full potential.</p>
+      <a href="#" class="btn primary-btn">
+        Download for Desktop
+      </a>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-logo">SmartStudy.</div>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Contact Us</a>
+    </div>
+    <p>Email: support@smartstudy.ai</p>
+    <p style="margin-top: 1rem; opacity: 0.5;">© 2026 SmartStudy AI. Crafted for excellence.</p>
+  </footer>
+
+  <div class="chatbot-container" id="chatbot">
+    <div class="chat-header">
+      <h3>Study Assistant AI</h3>
+      <span id="closeChat">✖</span>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+      <div class="bot-message">
+        👋 Hi! I'm your SmartStudy assistant. How can I help you with your studies today?
+      </div>
+    </div>
+
+    <div class="chat-input-area">
+      <input type="text" id="userInput" placeholder="Ask me anything...">
+      <button id="sendBtn">Send</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
