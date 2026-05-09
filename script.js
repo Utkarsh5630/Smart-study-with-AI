@@ -1,4 +1,30 @@
 
+// Hamburger Menu Functionality
+const hamburger = document.getElementById("hamburger");
+const navLinks = document.getElementById("navLinks");
+
+hamburger.addEventListener("click", () => {
+  hamburger.classList.toggle("active");
+  navLinks.classList.toggle("active");
+});
+
+// Close mobile menu when a link is clicked
+const navItems = navLinks.querySelectorAll("a");
+navItems.forEach(item => {
+  item.addEventListener("click", () => {
+    hamburger.classList.remove("active");
+    navLinks.classList.remove("active");
+  });
+});
+
+// Close mobile menu when clicking outside
+document.addEventListener("click", (e) => {
+  if (!e.target.closest(".navbar")) {
+    hamburger.classList.remove("active");
+    navLinks.classList.remove("active");
+  }
+});
+
 const chatbot = document.getElementById("chatbot");
 const openChat = document.getElementById("openChat");
 const closeChat = document.getElementById("closeChat");
